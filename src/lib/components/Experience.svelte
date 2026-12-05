@@ -4,7 +4,7 @@
       role: 'Package Maintainer',
       org: 'Debian Project',
       period: 'Oct 2025 – Present',
-      description: 'Debian Package Maintainer for the noss RSS/Atom feed aggregator. Handles packaging, dependency updates, bug fixes, and security patches while following Debian policy and release standards.',
+      description: 'Maintainer of the noss RSS/Atom feed aggregator package in the official Debian repository. Responsible for packaging, dependency management, and security updates following Debian policy.',
     },
   ];
 </script>

@@ -7,11 +7,12 @@
         <span class="hero-title-serif">Maniyanthara Rajesh</span>
       </h1>
       <p class="hero-subtitle">
-        I build production-ready systems — from <strong>Go</strong> backends
-        and Linux-based kiosk OSes to edge AI and computer vision.
-        I maintain <strong>Debian</strong> packages and have won
-        <span class="highlight-count">9</span> hackathons by turning
-        ambitious ideas into working products.
+        Product-focused engineer building high-performance systems and
+        rapid prototypes in <strong>Go</strong>, <strong>PostgreSQL</strong>
+        and <strong>Linux</strong> — from secure sandboxed environments to
+        edge AI and computer vision. I maintain <strong>Debian</strong>
+        packages and have won
+        <span class="highlight-count">15</span> hackathons.
       </p>
       <div class="hero-actions">
         <a href="#projects" class="btn btn-primary">View Projects</a>

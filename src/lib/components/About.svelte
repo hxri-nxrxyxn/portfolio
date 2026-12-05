@@ -7,10 +7,11 @@
     <div class="about-grid">
       <div class="about-text">
         <p class="serif about-lead">
-          I build systems in Go — backend services, kiosk OSes,
-          computer vision pipelines. I maintain the <strong>noss</strong>
-          RSS package for Debian and ship projects from hackathons
-          that actually work.
+          Product-focused engineer building high-performance systems and
+          rapid prototypes using <strong>Go</strong>, <strong>PostgreSQL</strong>
+          and <strong>Linux</strong>. I maintain the <strong>noss</strong>
+          RSS package for Debian, and I've worked across computer vision,
+          embedded devices and secure sandboxed environments.
         </p>
         <p>
           I enjoy taking ideas that seem overly ambitious for a weekend
@@ -21,11 +22,11 @@
       </div>
       <div class="about-stats">
         <div class="stat">
-          <span class="stat-number">9×</span>
+          <span class="stat-number">15×</span>
           <span class="stat-label">Hackathon Winner</span>
         </div>
         <div class="stat">
-          <span class="stat-number">5+</span>
+          <span class="stat-number">6</span>
           <span class="stat-label">Production Projects</span>
         </div>
         <div class="stat">

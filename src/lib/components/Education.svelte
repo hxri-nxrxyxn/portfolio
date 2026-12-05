@@ -2,26 +2,48 @@
   <div class="container">
     <div class="section-header">
       <p class="section-label">Education</p>
-      <h2>Saintgits College of Engineering</h2>
+      <h2>Where I Study</h2>
     </div>
-    <div class="education-card">
-      <div class="education-main">
-        <h3 class="education-degree">B.Tech in Computer Science & Engineering</h3>
-        <p class="education-location">Kottayam, Kerala</p>
-        <div class="education-meta">
-          <span class="education-gpa">CGPA: <strong>7.5 / 10</strong></span>
-          <span class="education-divider">·</span>
-          <span class="education-year">Expected Graduation: April 2027</span>
+
+    <div class="education-list">
+      <div class="education-card">
+        <div class="education-main">
+          <h3 class="education-degree">B.Tech in Computer Science & Engineering</h3>
+          <p class="education-location">Saintgits College of Engineering (Autonomous) · Kottayam, Kerala</p>
+          <div class="education-meta">
+            <span class="education-gpa">CGPA: <strong>7.5 / 10</strong></span>
+            <span class="education-divider">·</span>
+            <span class="education-year">Expected Graduation: April 2027</span>
+          </div>
+        </div>
+        <div class="education-logo">
+          <span class="education-initials">S</span>
         </div>
       </div>
-      <div class="education-logo">
-        <span class="education-initials">S</span>
+
+      <div class="education-card">
+        <div class="education-main">
+          <h3 class="education-degree">B.S. in Computer Science & Information Engineering</h3>
+          <p class="education-location">National Chung Cheng University · Taiwan</p>
+          <div class="education-meta">
+            <span class="education-year">Feb 2026 – Jun 2026</span>
+          </div>
+        </div>
+        <div class="education-logo">
+          <span class="education-initials">N</span>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
 <style>
+  .education-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+  }
+
   .education-card {
     display: flex;
     align-items: center;

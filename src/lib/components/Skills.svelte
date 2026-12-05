@@ -2,26 +2,30 @@
   const skillGroups = [
     {
       category: 'Languages',
-      skills: ['Go', 'Python', 'JavaScript', 'TypeScript'],
+      skills: ['Go', 'Python', 'JavaScript'],
     },
     {
       category: 'Frameworks',
-      skills: ['SvelteKit', 'Node.js', 'Vue.js', 'Nuxt.js'],
+      skills: ['SvelteKit', 'NodeJS', 'Vue.js', 'Nuxt.js'],
     },
     {
-      category: 'Databases & Systems',
-      skills: ['PostgreSQL', 'Linux', 'Docker', 'Systemd', 'QEMU'],
+      category: 'Databases',
+      skills: ['PostgreSQL'],
+    },
+    {
+      category: 'Systems',
+      skills: ['Linux', 'Docker', 'Systemd', 'QEMU'],
     },
     {
       category: 'AI & Computer Vision',
-      skills: ['TensorFlow', 'MediaPipe', 'OpenCV'],
+      skills: ['TensorFlow', 'MediaPipe', 'OpenCV', 'Qwen', 'VLM Fine-tuning'],
     },
     {
       category: 'Embedded & IoT',
       skills: ['Raspberry Pi', 'MQTT'],
     },
     {
-      category: 'DevOps & Infrastructure',
+      category: 'DevOps',
       skills: ['Git', 'CI/CD', 'Cloudflare Tunnels'],
     },
   ];

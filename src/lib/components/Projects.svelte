@@ -1,38 +1,45 @@
 <script lang="ts">
   const projects = [
     {
+      title: 'FrameWise 2.0',
+      subtitle: 'AI Photography & Posing Assistant',
+      date: 'Oct 2026',
+      description: 'A voice-guided autonomous photography app for real-time aesthetic and pose guidance. Fine-tuned the Qwen3-VL 8B model on 1,200 images and combined it with a PoseNet pipeline.',
+      tags: ['Qwen3-VL', 'PoseNet', 'Fine-tuning', 'Computer Vision'],
+    },
+    {
       title: 'SecureBox Vault',
       subtitle: 'Zero-Trace Digital Clean Room',
       date: 'Feb 2026',
-      description: 'A stateless kiosk OS that runs read-only environments with volatile sessions. Each user session is isolated inside a QEMU sandbox. Document transfers go through encrypted Cloudflare Tunnels. Built to prevent sensitive data leakage without leaving a trace.',
+      description: 'A stateless kiosk OS preventing SPII leakage using read-only environments and volatile sessions. Isolated user sessions in a QEMU sandbox with encrypted document transfer via Cloudflare Tunnels.',
       tags: ['QEMU', 'Linux', 'Cloudflare', 'Security'],
     },
     {
       title: 'Kesla',
       subtitle: 'High-Performance EV Dashboard',
       date: 'Jan 2026',
-      description: 'An EV dashboard OS that boots in under 3 seconds on a Raspberry Pi. Uses systemd optimization for fast startup and MediaPipe for 3D gesture navigation. Runs on a minimal Chromium kiosk. Designed to make EV diagnostics feel as responsive as the car itself.',
+      description: 'An EV dashboard OS achieving <3s cold boot on Raspberry Pi via systemd optimization. Implemented 3D gesture navigation using MediaPipe with a minimal Chromium kiosk UI.',
       tags: ['Raspberry Pi', 'systemd', 'MediaPipe', 'Chromium'],
     },
     {
       title: 'Veekshan',
       subtitle: 'Edge-AI Surveillance Search',
       date: 'Jan 2026',
-      description: 'Search surveillance footage using natural language — "person in green shirt." Built a pipeline that connects NLP queries to computer vision models running on local hardware. Eliminates hours of manually reviewing video.',
+      description: 'Built natural-language search for surveillance footage (e.g., \u201cperson in green shirt\u201d). Designed an NLP-to-computer-vision pipeline optimized for local edge inference.',
       tags: ['Computer Vision', 'NLP', 'Edge AI', 'Embedded'],
     },
     {
       title: 'Mishran',
       subtitle: 'AI Multi-Camera Production System',
       date: 'Jan 2026',
-      description: 'Syncs video feeds from multiple phones into one timeline. Uses an n8n-orchestrated AI agent to select shots autonomously during live production. Built for multi-camera setups without the usual production crew.',
+      description: 'A backend synchronizing multiple smartphone video feeds into a unified timeline. Implemented autonomous shot selection using an AI agent orchestrated via n8n.',
       tags: ['n8n', 'AI Agents', 'Video', 'Backend'],
     },
     {
       title: 'EyeTap',
       subtitle: 'Gaze-Controlled Interface',
       date: 'Oct 2025',
-      description: 'A gaze-tracking interface for hands-free computer control. Uses OpenCV and dlib for real-time eye estimation at 30 FPS. Streams video from Android over WebSockets. Built for scenarios where touching a screen isn\'t an option.',
+      description: 'A gaze-tracking interface enabling hands-free OS interaction. Built real-time gaze estimation using OpenCV and dlib with Android streaming via WebSockets.',
       tags: ['OpenCV', 'dlib', 'WebSockets', 'Android'],
     },
   ];

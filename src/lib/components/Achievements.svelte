@@ -1,14 +1,20 @@
 <script lang="ts">
   const achievements = [
-    { name: 'HackEFX 2.0', place: '1st Place' },
-    { name: 'Code Kalari National Hackathon', place: '1st Place' },
-    { name: 'Genesis 2.0', place: '3rd + Best Technical Implementation' },
-    { name: 'AgentX', place: '2nd Place' },
-    { name: 'Shastra 2k25', place: '1st Place' },
-    { name: 'Eneriya \'25', place: '1st Place' },
-    { name: 'Samvidhi 2024', place: '1st Place' },
-    { name: 'Pegasus 3.0', place: '3rd Place' },
-    { name: 'ECHO Hackathon', place: '1st Place' },
+    { name: 'Hack2Pitch Hackathon', place: '1st Prize' },
+    { name: 'Define 4.0 National Hackathon', place: '1st Prize' },
+    { name: 'Cooee Hackathon', place: '1st Prize' },
+    { name: "Hackathena'26 National Hackathon", place: '3rd Prize' },
+    { name: "Ascent'26", place: '3rd Prize' },
+    { name: "Venture'26", place: '1st Prize' },
+    { name: 'HackEFX 2.0', place: '1st Prize' },
+    { name: 'Code Kalari National Hackathon', place: '1st Prize' },
+    { name: 'Genesis 2.0', place: '3rd Prize + Best Technical Implementation' },
+    { name: 'AgentX', place: '2nd Prize' },
+    { name: 'Shastra 2k25', place: '1st Prize' },
+    { name: "Eneriya '25", place: '1st Prize' },
+    { name: 'Samvidhi 2024', place: '1st Prize' },
+    { name: 'Pegasus 3.0', place: '3rd Prize' },
+    { name: 'ECHO Hackathon', place: '1st Prize' },
   ];
 </script>
 
@@ -16,7 +22,7 @@
   <div class="container">
     <div class="section-header">
       <p class="section-label">Achievements</p>
-      <h2>9× Hackathon Winner</h2>
+      <h2>15× Hackathon Winner</h2>
     </div>
     <div class="achievements-grid">
       {#each achievements as ach, i}
