@@ -2,7 +2,7 @@
   const achievements = [
     { name: 'Hack2Pitch Hackathon', place: '1st Prize' },
     { name: 'Define 4.0 National Hackathon', place: '1st Prize' },
-    { name: 'Cooee Hackathon', place: '1st Prize' },
+    { name: "RealmHack '26 National Level", place: '1st Prize' },
     { name: "Hackathena'26 National Hackathon", place: '3rd Prize' },
     { name: "Ascent'26", place: '3rd Prize' },
     { name: "Venture'26", place: '1st Prize' },
